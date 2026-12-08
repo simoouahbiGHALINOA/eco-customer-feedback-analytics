@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eco-customer-feedback-analytics"
+version = "0.1.0"
+description = "A transparent keyword-based categorizer for customer feedback samples."
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dev = ["ruff>=0.11"]
+
+[project.scripts]
+eco-customer-feedback-analytics = "eco_customer_feedback_analytics.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
